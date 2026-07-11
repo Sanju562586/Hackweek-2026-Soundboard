@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Browser Soundboard | HackWeek 2026</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app-container">
+    <header class="app-header">
+        <div class="brand">
+            <div class="logo-icon">
+                <i class="fa-solid fa-face-grin-tears"></i>
+            </div>
+            <div>
+                <h1>Meme Soundboard</h1>
+                <p class="subtitle">12 of the most viral internet meme sound effects</p>
+            </div>
+        </div>
+        <div class="global-controls">
+            <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ" target="_blank" class="btn btn-primary" title="Watch Video Demo">
+                <i class="fa-solid fa-play"></i>
+                <span>Video Demo</span>
+            </a>
+            <div class="volume-control">
+                <i class="fa-solid fa-volume-high" id="volume-icon"></i>
+                <input type="range" id="volume-slider" min="0" max="100" value="80" class="volume-slider" aria-label="Volume">
+                <span id="volume-value">80%</span>
+            </div>
+            <button id="stop-all" class="btn btn-danger">
+                <i class="fa-solid fa-square"></i>
+                <span>Stop All</span>
+            </button>
+        </div>
+    </header>
+
+    <main class="sound-grid">
+        <button class="sound-card size-medium" data-sound="1" data-key="q">
+            <div class="sound-keybind">Q</div>
+            <div class="sound-icon"><i class="fa-solid fa-face-laugh-squint"></i></div>
+            <span class="sound-name">BRUH!</span>
+            <span class="sound-meta">Classic Sound Effect</span>
+        </button>
+        <button class="sound-card size-large" data-sound="2" data-key="w">
+            <div class="sound-keybind">W</div>
+            <div class="sound-icon"><i class="fa-solid fa-circle-exclamation"></i></div>
+            <span class="sound-name">Vine Boom</span>
+            <span class="sound-meta">Dramatic Shock</span>
+        </button>
+        <button class="sound-card size-small" data-sound="3" data-key="e">
+            <div class="sound-keybind">E</div>
+            <div class="sound-icon"><i class="fa-solid fa-skull"></i></div>
+            <span class="sound-name">Roblox Oof</span>
+            <span class="sound-meta">Classic Death Sound</span>
+        </button>
+        <button class="sound-card size-medium" data-sound="4" data-key="r">
+            <div class="sound-keybind">R</div>
+            <div class="sound-icon"><i class="fa-solid fa-bell"></i></div>
+            <span class="sound-name">Taco Bell DONG!</span>
+            <span class="sound-meta">Metallic Bell Bong</span>
+        </button>
+        <button class="sound-card size-small" data-sound="5" data-key="t">
+            <div class="sound-keybind">T</div>
+            <div class="sound-icon"><i class="fa-solid fa-star"></i></div>
+            <span class="sound-name">Anime WOW</span>
+            <span class="sound-meta">Twitch Girl Sensation</span>
+        </button>
+        <button class="sound-card size-large" data-sound="6" data-key="y">
+            <div class="sound-keybind">Y</div>
+            <div class="sound-icon"><i class="fa-solid fa-triangle-exclamation"></i></div>
+            <span class="sound-name">Windows XP Error</span>
+            <span class="sound-meta">System Glitch Sound</span>
+        </button>
+        <button class="sound-card size-medium" data-sound="7" data-key="a">
+            <div class="sound-keybind">A</div>
+            <div class="sound-icon"><i class="fa-solid fa-microphone"></i></div>
+            <span class="sound-name">Bababooey</span>
+            <span class="sound-meta">Classic Prank Shout</span>
+        </button>
+        <button class="sound-card size-small" data-sound="8" data-key="s">
+            <div class="sound-keybind">S</div>
+            <div class="sound-icon"><i class="fa-solid fa-hammer"></i></div>
+            <span class="sound-name">Bonk</span>
+            <span class="sound-meta">Silly Dog Hammer</span>
+        </button>
+        <button class="sound-card size-large" data-sound="9" data-key="d">
+            <div class="sound-keybind">D</div>
+            <div class="sound-icon"><i class="fa-solid fa-skull-crossbones"></i></div>
+            <span class="sound-name">GTA V Wasted</span>
+            <span class="sound-meta">Grand Theft Auto Death</span>
+        </button>
+        <button class="sound-card size-medium" data-sound="10" data-key="f">
+            <div class="sound-keybind">F</div>
+            <div class="sound-icon"><i class="fa-solid fa-gavel"></i></div>
+            <span class="sound-name">DUN DUN!</span>
+            <span class="sound-meta">Law & Order Drama</span>
+        </button>
+        <button class="sound-card size-small" data-sound="11" data-key="g">
+            <div class="sound-keybind">G</div>
+            <div class="sound-icon"><i class="fa-solid fa-gamepad"></i></div>
+            <span class="sound-name">Discord Alert</span>
+            <span class="sound-meta">Triggering Message Ring</span>
+        </button>
+        <button class="sound-card size-medium" data-sound="12" data-key="h">
+            <div class="sound-keybind">H</div>
+            <div class="sound-icon"><i class="fa-solid fa-wind"></i></div>
+            <span class="sound-name">Yeet</span>
+            <span class="sound-meta">Silly Throw Motion</span>
+        </button>
+    </main>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
